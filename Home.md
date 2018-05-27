@@ -19,8 +19,8 @@
 </a>
 </p>
 
-<p style="text-align: center">
-Looking for **Marble.js** documentation? Please visit <a href="http://marblejs.com">marblejs.com</a>.
+<p align="center">
+Looking for <strong>Marble.js</strong> documentation? Please visit <a href="http://marblejs.com">marblejs.com</a>.
 </p>
 
 ## License
