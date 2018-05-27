@@ -20,7 +20,7 @@
 </p>
 
 <p style="text-align: center">
-Looking for **Marble.js** documentation? Please visit [marblejs.com](http://marblejs.com).
+Looking for **Marble.js** documentation? Please visit <a href="http://marblejs.com">marblejs.com</a>.
 </p>
 
 ## License
