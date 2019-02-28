@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="http://marblejs.com">
+  <a href="https://marblejs.com">
     <img src="https://github.com/marblejs/marble/blob/master/assets/img/logo.png?raw=true" width="320" alt="Marble.js logo"/>
   </a>
 </p>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-Looking for <strong>Marble.js</strong> documentation? Please visit <a href="http://marblejs.com">marblejs.com</a>.
+Looking for <strong>Marble.js</strong> documentation? Please visit <a href="https://docs.marblejs.com">docs.marblejs.com</a>.
 </p>
 
 ## License
