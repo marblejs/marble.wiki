@@ -1,6 +1,7 @@
 This page outlines specific features and fixes that are scheduled or planned for given releases.
 
 # Future
+* Investigate HTTP/2 + HTTP/3 protocol integration
 * Investigate possibility of merging `@marblejs/websockets` module with `@marblejs/messaging`
 * CLI for scaffolding Marble.js apps [#109](https://github.com/marblejs/marble/issues/109)
 * `@marblejs/testing` - out of the box support for Swagger spec generation
