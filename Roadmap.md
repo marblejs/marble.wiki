@@ -11,5 +11,6 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
 
 # 3.1 (April 2020)
+- [ ] `@marblejs/core/messaging/websockets` - customizable log levels
 - [ ] `@marblejs/messaging` - official (non-beta) support for Redis transport layer
 - [ ] `@marblejs/websockets` - event stream handler for `createWebSocketServer` factory [#160](https://github.com/marblejs/marble/issues/160)
