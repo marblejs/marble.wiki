@@ -14,3 +14,6 @@ This page outlines specific features and fixes that are scheduled or planned for
 - [ ] `@marblejs/core/messaging/websockets` - customizable log levels
 - [ ] `@marblejs/messaging` - official (non-beta) support for Redis transport layer
 - [ ] `@marblejs/websockets` - event stream handler for `createWebSocketServer` factory [#160](https://github.com/marblejs/marble/issues/160)
+
+# 3.0 (March 2020)
+- Official 3.0 release
