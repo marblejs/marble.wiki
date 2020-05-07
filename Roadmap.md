@@ -9,9 +9,12 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/messaging` - GRPC transport layer
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
 
+# 3.3 (June/July 2020)
+- [ ] `@marblejs/testing` - Messaging TestBed
+
 # 3.2 (May/June 2020)
 - [ ] `@marblejs/core/messaging/websockets` - customizable log levels
-- [ ] `@marblejs/testing` - dedicated testing module for HTTP and messaging
+- [ ] `@marblejs/testing` - dedicated testing module including HTTP TestBed
 
 # 3.1 (April 2020)
 - [x] `@marblejs/messaging` - official (non-beta) support for Redis transport layer
