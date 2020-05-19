@@ -7,13 +7,14 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/testing` - out of the box support for Swagger spec generation
 * `@marblejs/messaging` - NATS transport layer
 * `@marblejs/messaging` - GRPC transport layer
+* `@marblejs/messaging` - AMQP message broadcast (fanout exchange)
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
+* `@marblejs/core/messaging/websockets` - customizable log levels
 
 # 3.3 (June/July 2020)
 - [ ] `@marblejs/testing` - Messaging TestBed
 
 # 3.2 (May/June 2020)
-- [ ] `@marblejs/core/messaging/websockets` - customizable log levels
 - [ ] `@marblejs/testing` - dedicated testing module including HTTP TestBed
 
 # 3.1 (April 2020)
