@@ -11,7 +11,7 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
 * `@marblejs/core/messaging/websockets` - customizable log levels
 
-# 3.3 (June/July 2020)
+# 3.3 (July 2020)
 - [ ] `@marblejs/testing` - Messaging TestBed
 - [ ] `@marblejs/core` - new Event builder
 
