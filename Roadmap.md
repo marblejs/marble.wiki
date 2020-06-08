@@ -13,9 +13,10 @@ This page outlines specific features and fixes that are scheduled or planned for
 
 # 3.3 (June/July 2020)
 - [ ] `@marblejs/testing` - Messaging TestBed
+- [ ] `@marblejs/core` - new Event builder
 
 # 3.2 (May/June 2020)
-- [ ] `@marblejs/testing` - dedicated testing module including HTTP TestBed
+- [x] `@marblejs/testing` - dedicated testing module including HTTP TestBed
 
 # 3.1 (April 2020)
 - [x] `@marblejs/messaging` - official (non-beta) support for Redis transport layer
