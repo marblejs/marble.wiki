@@ -13,7 +13,7 @@ This page outlines specific features and fixes that are scheduled or planned for
 
 # 3.3 (July 2020)
 - [ ] `@marblejs/testing` - Messaging TestBed
-- [ ] `@marblejs/core` - new Event builder
+- [x] `@marblejs/core` - new Event builder
 
 # 3.2 (May/June 2020)
 - [x] `@marblejs/testing` - dedicated testing module including HTTP TestBed
