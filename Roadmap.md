@@ -14,6 +14,7 @@ This page outlines specific features and fixes that are scheduled or planned for
 # 3.3 (July 2020)
 - [ ] `@marblejs/testing` - Messaging TestBed
 - [x] `@marblejs/core` - new Event builder
+- [x] `@marblejs/messaging` - auto reject unhandled messages in message acknowledgement transport layers
 
 # 3.2 (May/June 2020)
 - [x] `@marblejs/testing` - dedicated testing module including HTTP TestBed
