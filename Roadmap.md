@@ -15,7 +15,7 @@ This page outlines specific features and fixes that are scheduled or planned for
 - [ ] `@marblejs/testing` - Messaging TestBed
 
 # 3.4 (August 2020)
-- [ ] `@marblejs/messaging` - more detailed logs for event validation errors
+- [x] `@marblejs/messaging` - more detailed logs for event validation errors
 - [x] `@marblejs/messaging` - customizable timeout option for `EventBus`
 - [x] `@marblejs/core` - [derived context](https://github.com/marblejs/marble/pull/288)
 
