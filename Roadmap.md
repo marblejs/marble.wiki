@@ -11,8 +11,15 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
 * `@marblejs/core/messaging/websockets` - customizable log levels
 
-# 3.5 (September 2020)
+# 4.1 (not specified)
 - [ ] `@marblejs/testing` - Messaging TestBed
+
+# 4.0 (October 2021)
+- [x] all - RxJS v7 support
+- [x] `@marblejs/http` - dedicated HTTP module
+- [x] `@marblejs/http` - headers normalization
+- [x] `@marblejs/http` - eager loading of `HttpErrorEffect` and `HttpOutputEffect` 
+- [x] `@marblejs-contrib`
 
 # 3.4 (August 2020)
 - [x] `@marblejs/messaging` - more detailed logs for event validation errors
