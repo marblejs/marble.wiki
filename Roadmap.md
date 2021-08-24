@@ -9,7 +9,7 @@ This page outlines specific features and fixes that are scheduled or planned for
 * `@marblejs/messaging` - GRPC transport layer
 * `@marblejs/messaging` - AMQP message broadcast (fanout exchange)
 * `@marblejs/middleware-rate-limiter` - middleware for limiting concurrent requests
-* `@marblejs/core/messaging/websockets` - customizable log levels
+* `@marblejs/http/messaging/websockets` - customizable log levels
 
 # 4.1 (not specified)
 - [ ] `@marblejs/testing` - Messaging TestBed
